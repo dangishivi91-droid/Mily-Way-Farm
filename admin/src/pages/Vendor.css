@@ -1,0 +1,261 @@
+.vendors-page {
+  min-height: calc(100vh - 68px);
+  padding: 32px 36px 48px;
+  background: #f5f7f4;
+  color: #263b2b;
+  font-family: Arial, sans-serif;
+}
+
+.vendors-heading {
+  margin-bottom: 24px;
+}
+
+.vendors-eyebrow {
+  margin: 0 0 8px;
+  color: #6e946d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.vendors-heading h1 {
+  margin: 0;
+  color: #25342a;
+  font-size: clamp(26px, 4vw, 34px);
+}
+
+.vendors-heading > div > p:last-child {
+  margin: 8px 0 0;
+  color: #879188;
+  font-size: 13px;
+}
+
+.vendors-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.vendor-stat-card,
+.vendor-form-card,
+.vendors-list-card {
+  border: 1px solid #e8ece7;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(36 54 40 / 4%);
+}
+
+.vendor-stat-card {
+  padding: 18px;
+}
+
+.vendor-stat-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 11px;
+  font-size: 17px;
+}
+
+.vendor-stat-icon.green {
+  background: #eaf4e8;
+  color: #4d8651;
+}
+
+.vendor-stat-icon.blue {
+  background: #e9f1fa;
+  color: #4f7cae;
+}
+
+.vendor-stat-icon.orange {
+  background: #fbf0e5;
+  color: #c27c3e;
+}
+
+.vendor-stat-card p {
+  margin: 14px 0 7px;
+  color: #89948b;
+  font-size: 12px;
+}
+
+.vendor-stat-card h2 {
+  margin: 0;
+  color: #26362b;
+  font-size: 24px;
+}
+
+.vendor-form-card,
+.vendors-list-card {
+  margin-bottom: 20px;
+  padding: 22px;
+}
+
+.vendor-form-card h2,
+.vendors-list-heading h2 {
+  margin: 0;
+  color: #2b3a2f;
+  font-size: 17px;
+}
+
+.vendor-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.vendor-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #58665b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.vendor-form input,
+.vendor-search {
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #dfe6de;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: #34443a;
+  font: inherit;
+  font-size: 12px;
+}
+
+.vendor-form input:focus,
+.vendor-search:focus {
+  border-color: #71964e;
+  box-shadow: 0 0 0 3px rgb(113 150 78 / 12%);
+}
+
+.vendor-form input::placeholder,
+.vendor-search::placeholder {
+  color: #a4ada5;
+}
+
+.vendor-form button {
+  align-self: end;
+  min-height: 42px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #426b43;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.vendor-form button:hover {
+  background: #315536;
+}
+
+.vendors-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.vendors-list-heading p {
+  margin: 5px 0 0;
+  color: #929c93;
+  font-size: 11px;
+}
+
+.vendor-search {
+  width: min(100%, 240px);
+}
+
+.vendors-table-wrap {
+  overflow-x: auto;
+}
+
+.vendors-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.vendors-table th {
+  padding: 12px;
+  background: #f8faf7;
+  color: #929c93;
+  font-size: 9px;
+  letter-spacing: 0.5px;
+}
+
+.vendors-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #edf0ec;
+  color: #758076;
+  font-size: 11px;
+}
+
+.vendors-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.vendors-table .vendor-name-cell {
+  color: #35453a;
+  font-weight: 700;
+}
+
+.vendor-status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: #eaf4e8;
+  color: #548359;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.vendors-table .vendor-empty {
+  padding: 30px 12px;
+  color: #929c93;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .vendors-page {
+    padding: 24px 18px 36px;
+  }
+
+  .vendors-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .vendors-page {
+    padding: 20px 14px 32px;
+  }
+
+  .vendors-stats,
+  .vendor-form {
+    grid-template-columns: 1fr;
+  }
+
+  .vendors-list-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .vendor-search {
+    width: 100%;
+  }
+
+  .vendor-form-card,
+  .vendors-list-card {
+    padding: 17px 14px;
+  }
+}
